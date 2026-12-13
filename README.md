@@ -15,6 +15,49 @@
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+```mermaid
+flowchart TD
+    A{"What Is Your Mining Objective?"}
+
+    A -->|Predict Outcomes| B{"Target Variable?"}
+    A -->|Discover Groups| C{"Data Structure?"}
+    A -->|Discover Patterns| D{"Pattern Type?"}
+    A -->|Detect Anomalies| E{"Data Type?"}
+    A -->|Analyze Time| F{"Temporal Objective?"}
+    A -->|Analyze Graphs| G{"Graph Objective?"}
+
+    B -->|Categorical| B1["Classification"]
+    B -->|Continuous| B2["Regression"]
+
+    C -->|Numeric Features| C1["K-Means / DBSCAN"]
+    C -->|Hierarchical Groups| C2["Hierarchical Clustering"]
+    C -->|Graph Communities| C3["Louvain / Leiden"]
+
+    D -->|Item Associations| D1["Apriori / FP-Growth"]
+    D -->|Frequent Sequences| D2["PrefixSpan"]
+    D -->|Frequent Subgraphs| D3["gSpan"]
+
+    E -->|Tabular Data| E1["Isolation Forest / LOF"]
+    E -->|Temporal Data| E2["Time-Series Anomaly Detection"]
+    E -->|Graph Data| E3["Graph Anomaly Detection"]
+
+    F -->|Forecast Future Values| F1["ARIMA / Temporal Models"]
+    F -->|Detect Structural Changes| F2["Change-Point Detection"]
+    F -->|Discover Temporal Patterns| F3["Sequential Pattern Mining"]
+
+    G -->|Predict Connections| G1["Link Prediction"]
+    G -->|Classify Graphs| G2["GNN / Graph Kernels"]
+    G -->|Discover Communities| G3["Community Detection"]
+    G -->|Find Graph Patterns| G4["Subgraph Mining"]
+
+    classDef decision fill:#E3F2FD,stroke:#1565C0,color:#111
+    classDef result fill:#E8F5E9,stroke:#2E7D32,color:#111
+
+    class A,B,C,D,E,F,G decision
+    class B1,B2,C1,C2,C3,D1,D2,D3 result
+    class E1,E2,E3,F1,F2,F3,G1,G2,G3,G4 result
+```
+
 ## 📖 Contents
 - [Selection](#selection)
 - [Pre-processing](#pre-processing)
