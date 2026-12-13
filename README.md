@@ -1,5 +1,38 @@
 <div align="center">
-  
+
+```mermaid
+flowchart TD
+    A["Cybersecurity Data Mining"]
+
+    A --> B["Network Traffic Mining"]
+    A --> C["Malware Mining"]
+    A --> D["Program Graph Mining"]
+    A --> E["Temporal Behavior Mining"]
+
+    B --> B1["Flow Classification"]
+    B --> B2["Traffic Clustering"]
+    B --> B3["Intrusion Detection"]
+
+    C --> C1["Malware Classification"]
+    C --> C2["Malware Family Clustering"]
+    C --> C3["Behavior Pattern Mining"]
+
+    D --> D1["CFG Mining"]
+    D --> D2["FCG Mining"]
+    D --> D3["Subgraph Pattern Mining"]
+    D --> D4["GNN Classification"]
+
+    E --> E1["API Sequence Mining"]
+    E --> E2["Time-Series Anomaly Detection"]
+    E --> E3["Behavior Change Detection"]
+
+    style A fill:#263238,color:#fff
+    style B fill:#1565C0,color:#fff
+    style C fill:#C62828,color:#fff
+    style D fill:#6A1B9A,color:#fff
+    style E fill:#00897B,color:#fff
+```
+
 # [**`Data mining`**](https://wikipedia.org/wiki/Data_mining) Toolkit
 </div>
 
